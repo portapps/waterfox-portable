@@ -6,7 +6,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/pierrec/lz4/v3"
+	"github.com/pierrec/lz4/v4"
 	"github.com/pkg/errors"
 )
 
